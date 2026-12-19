@@ -13,7 +13,8 @@
         }
     ],
     "require": {
-        "php": "^8.2"
+        "php": "^8.2",
+        "waldrum/wurzel": "*"
     },
     "require-dev": {
         "orchestra/testbench": "^10.0",
