@@ -1,0 +1,27 @@
+{
+    "name": "waldrum/monorepo",
+    "description": "Monorepo for the Waldrum Laravel package ecosystem",
+    "private": true,
+    "license": "MIT",
+    "repositories": [
+        {
+            "type": "path",
+            "url": "packages/*",
+            "options": {
+                "symlink": true
+            }
+        }
+    ],
+    "require": {
+        "php": "^8.2"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^10.0",
+        "phpunit/phpunit": "^11.0"
+    },
+    "autoload-dev": {
+        "Waldrum\\Wurzel\\Tests\\": "packages/wurzel/tests/"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
